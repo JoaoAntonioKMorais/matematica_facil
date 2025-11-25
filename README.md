@@ -1,3 +1,4 @@
+```
 -Matemática Fácil:
 Uma biblioteca Python simples, didática e open-source desenvolvida para facilitar cálculos matemáticos básicos.
 Ideal para estudantes, professores e qualquer pessoa que precise realizar operações matemáticas de forma rápida, clara e reutilizável.
@@ -59,3 +60,4 @@ Autores:
 
 João Antonio Koerich de Morais, Moacir Simas Neto
 GitHub: https://github.com/JoaoAntonioKMorais/matematica_facil
+```
