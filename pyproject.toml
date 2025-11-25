@@ -1,0 +1,18 @@
+[project]
+name = "matematica_facil"
+version = "0.1.0"
+description = "Uma biblioteca simples para cálculos matemáticos básicos."
+authors = [
+    { name = "João Antonio Koerich de Morais, Moacir Simas Neto" }
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/JoaoAntonioKMorais/matematica_facil"
+Repository = "https://github.com/JoaoAntonioKMorais/matematica_facil"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
